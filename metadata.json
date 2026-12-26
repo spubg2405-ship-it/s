@@ -1,0 +1,6 @@
+{
+  "name": "Analog Horror Studio",
+  "description": "Dark-themed script generator, storyboard workspace, and PC agent builder for automated 7-rule analog horror videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

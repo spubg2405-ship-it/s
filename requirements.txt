@@ -1,0 +1,9 @@
+flask
+flask-cors
+browser-use
+edge-tts
+moviepy
+google-genai
+pillow
+playwright
+pyinstaller
